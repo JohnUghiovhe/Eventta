@@ -4,9 +4,9 @@
   "description": "Eventta - A comprehensive ticketing and event management platform",
   "main": "dist/index.js",
   "scripts": {
-    "dev": "nodemon --exec ts-node src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && nodemon --exec ts-node src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "db:cleanup": "ts-node src/scripts/dbCleanup.ts",
     "test": "jest --coverage",
     "test:watch": "jest --watch",
